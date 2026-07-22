@@ -38,3 +38,29 @@ backend/staticfiles/
 # React frontend (Vite)
 frontend/node_modules/
 frontend/dist/
+ 
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.pytest_cache/
+coverage/
+
+# Build / packaging
+dist/
+build/
+node_modules/
+
+# Misc sensitive or large files
+flagged_output.json
+"flagged output .json"
+telegram.session
+*.joblib
+.cache/
+
