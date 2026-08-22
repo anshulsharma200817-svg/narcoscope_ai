@@ -130,7 +130,7 @@ No cloud keys or external dependencies required to run the sample dataset!
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/CodeVishal-17/narcoscopeAI_.git
+git clone https://github.com/anshulsharma200817-svg/narcoscopeAI_.git
 cd narcoscopeAI_
 ```
 
@@ -159,7 +159,7 @@ Open your browser at **http://localhost:5173/**.
 To deploy the entire system (Frontend + Backend + Database + Nginx) on any Linux server or cloud VM:
 
 ```bash
-git clone https://github.com/CodeVishal-17/narcoscopeAI_.git
+git clone https://github.com/anshulsharma200817-svg/narcoscopeAI_.git
 cd narcoscopeAI_
 
 # Launch all containers in the background:
@@ -207,4 +207,4 @@ python -m narcoscope.scrape telegram @channel_name -o data/tg_dump.json
 This software is built strictly for **Law Enforcement Agencies (LEAs)** and authorized researchers. It operates entirely on publicly accessible OSINT broadcasts and lawfully obtained data exports. It does not perform unauthorized hacking, wiretapping, or private data scraping. All subscriber identification procedures adhere strictly to lawful process under the **Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023** and the **Code of Criminal Procedure (CrPC)**.
 
 ---
-**Developed with ❤️ for Smart India Hackathon 2025**
+**Developed with ❤️ for Gwalior Police Cyber Cell Hackathon 2026**
