@@ -8,7 +8,7 @@
 
 **NarcoScope AI** is an advanced, production-grade OSINT intelligence platform developed for law enforcement agencies to identify, track, and triangulate synthetic drug trafficking operations across **Telegram**, **WhatsApp**, and **Instagram** in India.
 
-Designed specifically to solve **Smart India Hackathon (SIH) Problem Statement #01**, NarcoScope AI combines automated cross-platform ingestion, 3-pass hybrid AI/NLP content classification, custom Telegram bot fingerprinting, fuzzy cross-platform identity linking, and automated **Section 91 BNSS (CrPC)** legal subpoena generation into a unified investigator dashboard.
+Designed specifically to solve **Gwalior Police Cyber Cell Problem Statement #05**, NarcoScope AI combines automated cross-platform ingestion, 3-pass hybrid AI/NLP content classification, custom Telegram bot fingerprinting, fuzzy cross-platform identity linking, and automated **Section 91 BNSS (CrPC)** legal subpoena generation into a unified investigator dashboard.
 
 ---
 
